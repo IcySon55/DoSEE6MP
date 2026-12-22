@@ -58,6 +58,8 @@ If the source save was made with a full party, the game's internal "party full" 
 
 ## Attribution
 
+**Primary credit:** [6-Man Party on Nexus Mods](https://www.nexusmods.com/divinityoriginalsin/mods/105).
+
 This patcher uses the following third-party libraries, which are bundled in `tools/apply6mp`:
 
 - [LSLib](https://github.com/Norbyte/lslib) by Norbyte - LSF/LSX resource handling, save-package access, and Osiris story parsing/writing.
