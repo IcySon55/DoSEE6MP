@@ -1,4 +1,4 @@
-# DosEE6MP
+# Divinity Original Sin 2: 6 Man Party Save Patcher
 
 DosEE6MP is a save-game patcher for **Divinity: Original Sin - Enhanced Edition**. It adds support for a six-person party to a compatible DOS1 EE save.
 
