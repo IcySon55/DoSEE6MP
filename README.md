@@ -39,7 +39,7 @@ If no output path is supplied, the patcher writes a new file beside the input us
 
 - Back up the original save.
 - Use a save made by the compatible DOS1 EE game version.
-- Keep the 6-Man Party mod package enabled when you want the mod's runtime goal script available.
+- Keep the [6-Man Party](https://www.nexusmods.com/divinityoriginalsin/mods/105) mod package enabled.
 
 By default, the patcher creates a new output file and leaves the input file unchanged. Avoid specifying the input path as the output path.
 
@@ -47,17 +47,9 @@ By default, the patcher creates a new output file and leaves the input file unch
 
 If the source save was made with a full party, the game's internal "party full" event may remain set. Dismissing or re-recruiting a companion once causes the game to re-evaluate the party limit.
 
-## Repository contents
-
-- `apply6mp/Program.cs` - patcher source.
-- `apply6mp/*.dll` - runtime libraries required by the executable.
-- `unpacked_*` - unpacked save/resource samples used during development.
-- `QuickSave_*` - save-game samples.
-- `_tools/D-OS-Save-Editor` - a separate save-editor tool included for reference.
-
 ## Attribution
 
-**Primary credit:** [6-Man Party on Nexus Mods](https://www.nexusmods.com/divinityoriginalsin/mods/105).
+**Credit to the mod author:** [6-Man Party on Nexus Mods](https://www.nexusmods.com/divinityoriginalsin/mods/105).
 
 This patcher uses the following third-party libraries, which are bundled in `apply6mp`:
 
