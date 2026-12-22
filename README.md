@@ -21,7 +21,7 @@ The patcher checks for existing changes before adding them, so it can safely be 
 
 ## Usage
 
-Run the prebuilt executable from `tools/apply6mp`:
+Download the `apply6mp.zip` release asset and extract it. Run the prebuilt executable from the extracted `apply6mp` directory:
 
 ```text
 apply6mp.exe <save.lsv> [output.lsv]
@@ -49,9 +49,8 @@ If the source save was made with a full party, the game's internal "party full" 
 
 ## Repository contents
 
-- `tools/apply6mp/Program.cs` - patcher source.
-- `tools/apply6mp/apply6mp.exe` - prebuilt executable.
-- `tools/apply6mp/*.dll` - runtime libraries required by the executable.
+- `apply6mp/Program.cs` - patcher source.
+- `apply6mp/*.dll` - runtime libraries required by the executable.
 - `unpacked_*` - unpacked save/resource samples used during development.
 - `QuickSave_*` - save-game samples.
 - `_tools/D-OS-Save-Editor` - a separate save-editor tool included for reference.
@@ -60,7 +59,7 @@ If the source save was made with a full party, the game's internal "party full" 
 
 **Primary credit:** [6-Man Party on Nexus Mods](https://www.nexusmods.com/divinityoriginalsin/mods/105).
 
-This patcher uses the following third-party libraries, which are bundled in `tools/apply6mp`:
+This patcher uses the following third-party libraries, which are bundled in `apply6mp`:
 
 - [LSLib](https://github.com/Norbyte/lslib) by Norbyte - LSF/LSX resource handling, save-package access, and Osiris story parsing/writing.
 - [LSLibNative](https://github.com/Norbyte/lslib) - native component used by LSLib.
