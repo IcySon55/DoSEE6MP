@@ -39,7 +39,7 @@ If no output path is supplied, the patcher writes a new file beside the input us
 
 - Back up the original save.
 - Use a save made by the compatible DOS1 EE game version.
-- Keep the [6-Man Party](https://www.nexusmods.com/divinityoriginalsin/mods/105) mod package enabled.
+- Install/Keep the [6-Man Party](https://www.nexusmods.com/divinityoriginalsin/mods/105) mod package enabled.
 
 By default, the patcher creates a new output file and leaves the input file unchanged. Avoid specifying the input path as the output path.
 
